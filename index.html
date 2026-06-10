@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Owen Otim — Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- IMAGE MODAL -->
+  <div id="imageModal" class="modal">
+    <div class="modal-content">
+      <img src="mypic.jpg" alt="Owen Otim">
+      <button class="modal-close">&times;</button>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#hero" class="nav-logo">
+      <img src="mypic.jpg" alt="Owen">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#stack">Stack</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <p class="hero-greeting">Hello, world</p>
+    <p text-align: center>Hi, I'm</p>
+    <h1 class="hero-name">
+      <span data-text="Owen">Owen</span>
+      <span data-text="Otim.">Otim.</span>
+    </h1>
+    <p class="hero-role">
+      <em>Full-Stack Developer</em> &nbsp;·&nbsp; React, Laravel, TypeScript
+    </p>
+    <p class="hero-desc">
+      I build systems that handle real complexity — from <strong>role-based access control</strong> to
+      multi-workflow backends. Currently working on a nonprofit web platform
+      and always looking for the next problem worth solving.
+    </p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn-primary">See my work →</a>
+      <a href="#contact" class="btn-ghost">Get in touch</a>
+    </div>
+    <p class="availability">Open to freelance, full-time & project-based work</p>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <p class="section-eyebrow reveal">What I've built</p>
+    <h2 class="section-title reveal">Projects.</h2>
+
+    <div class="projects-grid">
+
+      <!-- SHIMS -->
+      <div class="project-card reveal">
+        <p class="project-type">Healthcare · Full-Stack</p>
+        <h3 class="project-title">SHIMS — Smart Hospital Inventory Management System</h3>
+        <p class="project-desc">
+          A hospital inventory platform built to cut stockouts and streamline
+          procurement workflows. Five user roles, each with scoped permissions.
+          A REST API powering real-time stock tracking, requisitions, and
+          purchase orders.
+        </p>
+        <div class="project-highlights">
+          <span class="highlight">5-role RBAC (Super Admin → Pharmacist)</span>
+          <span class="highlight">Laravel Sanctum token auth + Spatie permissions</span>
+          <span class="highlight">Predictive analytics dashboard with demand charts</span>
+          <span class="highlight">Full REST API with CORS-separated frontend/backend</span>
+        </div>
+        <div class="project-tech">
+          <span class="tech-tag">React 18</span>
+          <span class="tech-tag">TypeScript</span>
+          <span class="tech-tag">Laravel 11</span>
+          <span class="tech-tag">MySQL</span>
+          <span class="tech-tag">Sanctum</span>
+          <span class="tech-tag">Tailwind</span>
+        </div>
+      </div>
+
+      <!-- Hotel HMS -->
+      <div class="project-card reveal reveal-delay-1">
+        <p class="project-type">Hospitality · Full-Stack</p>
+        <h3 class="project-title">Integrated Hotel Staff Control System</h3>
+        <p class="project-desc">
+          A hotel operations platform managing the full employee lifecycle —
+          from onboarding to payroll. Six role tiers, shift scheduling, leave
+          and overtime approval flows, performance reviews, and a real-time
+          notification system.
+        </p>
+        <div class="project-highlights">
+          <span class="highlight">6-role hierarchy from CEO to Employee</span>
+          <span class="highlight">Payroll processing with overtime integration</span>
+          <span class="highlight">Performance review cycles with multi-stage approval</span>
+          <span class="highlight">Audit logs, dark mode, CSV export across all modules</span>
+        </div>
+        <div class="project-tech">
+          <span class="tech-tag">React</span>
+          <span class="tech-tag">Inertia.js</span>
+          <span class="tech-tag">Laravel 11</span>
+          <span class="tech-tag">TypeScript</span>
+          <span class="tech-tag">SQLite</span>
+          <span class="tech-tag">Tailwind</span>
+        </div>
+      </div>
+
+      <!-- Nonprofit WIP -->
+      <div class="project-card reveal reveal-delay-2">
+        <div class="wip-badge">In progress</div>
+        <p class="project-type">Nonprofit · Frontend + Backend</p>
+        <h3 class="project-title">Nonprofit Website</h3>
+        <p class="project-desc">
+          A cause-driven website currently in development. Handling contact
+          forms via PHPMailer, content managed through MySQL, and a clean
+          public-facing frontend built for clarity and trust.
+        </p>
+        <div class="project-highlights">
+          <span class="highlight">PHPMailer for transactional contact forms</span>
+          <span class="highlight">MySQL-backed content management</span>
+          <span class="highlight">Designed for accessibility and conversion</span>
+        </div>
+        <div class="project-tech">
+          <span class="tech-tag">PHP</span>
+          <span class="tech-tag">PHPMailer</span>
+          <span class="tech-tag">MySQL</span>
+          <span class="tech-tag">HTML/CSS</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section id="stack">
+    <p class="section-eyebrow reveal">Technologies</p>
+    <h2 class="section-title reveal">My stack.</h2>
+
+    <div class="stack-categories reveal">
+      <div class="stack-cat">
+        <p class="stack-cat-label">Frontend</p>
+        <div class="stack-items">
+          <span class="stack-item">React 18</span>
+          <span class="stack-item">TypeScript</span>
+          <span class="stack-item">Inertia.js</span>
+          <span class="stack-item">Tailwind CSS</span>
+          <span class="stack-item">Vite</span>
+        </div>
+      </div>
+      <div class="stack-cat">
+        <p class="stack-cat-label">Backend</p>
+        <div class="stack-items">
+          <span class="stack-item">Laravel 11</span>
+          <span class="stack-item">PHP 8.2</span>
+          <span class="stack-item">REST APIs</span>
+          <span class="stack-item">Sanctum Auth</span>
+          <span class="stack-item">PHPMailer</span>
+        </div>
+      </div>
+      <div class="stack-cat">
+        <p class="stack-cat-label">Database</p>
+        <div class="stack-items">
+          <span class="stack-item">MySQL</span>
+          <span class="stack-item">SQLite</span>
+          <span class="stack-item">Eloquent ORM</span>
+          <span class="stack-item">Migrations</span>
+        </div>
+      </div>
+      <div class="stack-cat">
+        <p class="stack-cat-label">Tooling</p>
+        <div class="stack-items">
+          <span class="stack-item">Git & GitHub</span>
+          <span class="stack-item">Composer</span>
+          <span class="stack-item">Apache / XAMPP</span>
+          <span class="stack-item">Figma</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <p class="section-eyebrow reveal">Background</p>
+    <h2 class="section-title reveal">About me.</h2>
+
+    <div class="about-layout reveal">
+      <div class="about-body">
+        <p>
+          I'm Owen — a full-stack developer based in Uganda, currently studying and building
+          real systems on the side. My focus is on <strong>Laravel + React applications</strong>
+          with proper architecture: clean APIs, role-based access, and frontends that actually
+          reflect the complexity underneath.
+        </p>
+        <p>
+          Both of my main projects — a hospital inventory platform and a hotel staff management
+          system — were built for school, but they're the kind of systems most developers
+          don't touch until they're deep into a job. I care about <strong>getting the details right</strong>:
+          permission models, audit trails, multi-step approval workflows.
+        </p>
+        <p>
+          Right now I'm working on a <strong>nonprofit website</strong> as a real client project —
+          my first outside of school. I'm actively growing, picking up new tools, and looking
+          for freelance work, collaborations, or a full-time role where I can contribute and learn fast.
+        </p>
+        <p>
+          If you're building something that needs a developer who takes
+          <strong>backend architecture seriously</strong> and can handle the frontend too — let's talk.
+        </p>
+      </div>
+
+      <div class="fact-list">
+        <div class="fact-row">
+          <span class="fact-label">Based in</span>
+          <span class="fact-value">Uganda 🇺🇬</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Primary stack</span>
+          <span class="fact-value">Laravel + React</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Currently building</span>
+          <span class="fact-value">Nonprofit website</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Looking for</span>
+          <span class="fact-value">Freelance / Full-time</span>
+        </div>
+        <div class="fact-row">
+          <span class="fact-label">Status</span>
+          <span class="fact-value" style="color: var(--accent);">Available for work</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-layout">
+      <div class="contact-left">
+        <p class="section-eyebrow">Let's work together</p>
+        <h2 class="section-title" style="margin-bottom: 0;">Got a project<br>in mind?</h2>
+        <a href="mailto:owenpowel28@gmail.com" class="contact-email">owenpowel28@gmail.com</a>
+        <p class="contact-note">
+          Open to freelance projects, full-time roles, and project-based collaborations.
+          Response within 24 hours.
+        </p>
+      </div>
+
+      <div class="social-list">
+        <a href="https://github.com/owenz06" class="social-item">
+          GitHub <span>↗</span>
+        </a>
+        <a href="#" class="social-item">
+          LinkedIn <span>↗</span>
+        </a>
+        <a href="#" class="social-item">
+          Download CV <span>↓</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2025 Owen Otim</span>
+    <span>Built from scratch · Open to work</span>
+  </footer>
+
+  <script>
+    const els = document.querySelectorAll('.reveal');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    els.forEach(el => obs.observe(el));
+
+    // Image modal
+    const modal = document.getElementById('imageModal');
+    const modalImg = document.querySelector('.modal-content img');
+    const closeBtn = document.querySelector('.modal-close');
+    const navLogoImg = document.querySelector('.nav-logo img');
+
+    navLogoImg.addEventListener('click', (e) => {
+      e.preventDefault();
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
+
+    closeBtn.addEventListener('click', () => {
+      modal.classList.remove('active');
+      document.body.style.overflow = 'auto';
+    });
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.classList.remove('active');
+        document.body.style.overflow = 'auto';
+      }
+    });
+
+    // Active nav link
+    const navLinks = document.querySelectorAll('.nav-links a');
+    const sections = document.querySelectorAll('section[id]');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        if (pageYOffset >= sectionTop - 200) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href').slice(1) === current) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
